@@ -1,0 +1,10 @@
+
+supplier_id,supplier_name,location,country,rating,contact_email
+SUP001,ABC Manufacturing,Chennai,India,4.5,abc@example.com
+SUP002,Global Components,Bangalore,India,4.2,global@example.com
+SUP003,TechParts Solutions,Hyderabad,India,4.7,techparts@example.com
+SUP004,Prime Suppliers,Mumbai,India,3.9,prime@example.com
+SUP005,Smart Industrial Co,Coimbatore,India,4.3,smart@example.com
+SUP006,Future Components,Pune,India,4.1,future@example.com
+SUP007,Elite Materials,Delhi,India,4.6,elite@example.com
+SUP008,Metro Supplies,Kochi,India,4.0,metro@example.com

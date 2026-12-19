@@ -1,0 +1,11 @@
+inventory_id,product_id,product_name,category,warehouse_id,warehouse_location,stock_quantity,reorder_level,unit_price,inventory_value,stock_status
+INV001,PRD001,Laptop,Electronics,WH001,Chennai,120,30,55000,6600000,Stock Available
+INV002,PRD002,Wireless Mouse,Accessories,WH001,Chennai,500,100,750,375000,Stock Available
+INV003,PRD003,Keyboard,Accessories,WH002,Bangalore,250,50,1200,300000,Stock Available
+INV004,PRD004,Monitor,Electronics,WH002,Bangalore,15,20,15000,225000,Reorder Required
+INV005,PRD005,Office Chair,Furniture,WH003,Hyderabad,80,25,6500,520000,Stock Available
+INV006,PRD006,Desk,Furniture,WH003,Hyderabad,40,15,8500,340000,Stock Available
+INV007,PRD007,Headphones,Electronics,WH001,Chennai,10,20,2500,25000,Reorder Required
+INV008,PRD008,USB Cable,Accessories,WH002,Bangalore,800,150,250,200000,Stock Available
+INV009,PRD009,Printer,Electronics,WH003,Hyderabad,35,10,18000,630000,Stock Available
+INV010,PRD010,Webcam,Electronics,WH001,Chennai,5,15,3200,16000,Reorder Required

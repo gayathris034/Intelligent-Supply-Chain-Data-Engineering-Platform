@@ -1,0 +1,13 @@
+shipment_id,order_id,carrier,dispatch_date,expected_delivery,actual_delivery,shipment_status,delivery_delay_days,delivery_performance,shipping_cost
+SHP001,ORD001,BlueDart,2026-12-02,2026-12-05,2026-12-05,Delivered,0.0,On Time,500
+SHP002,ORD002,DTDC,2026-12-03,2026-12-06,2026-12-07,Delayed,1.0,Delayed,100
+SHP003,ORD003,Delhivery,2026-12-04,2026-12-08,,In Transit,,Pending,250
+SHP004,ORD004,BlueDart,2026-12-05,2026-12-09,,Processing,,Pending,300
+SHP005,ORD005,DTDC,2026-12-06,2026-12-10,2026-12-09,Delivered,-1.0,Early,150
+SHP006,ORD006,Delhivery,2026-12-07,2026-12-11,,In Transit,,Pending,120
+SHP007,ORD007,BlueDart,2026-12-08,2026-12-12,,Processing,,Pending,400
+SHP008,ORD008,DTDC,2026-12-09,2026-12-13,2026-12-12,Delivered,-1.0,Early,80
+SHP009,ORD009,Delhivery,2026-12-10,2026-12-14,,Cancelled,,Cancelled,180
+SHP010,ORD010,BlueDart,2026-12-11,2026-12-15,,Processing,,Pending,350
+SHP011,ORD011,DTDC,2026-12-12,2026-12-16,,In Transit,,Pending,140
+SHP012,ORD012,Delhivery,2026-12-13,2026-12-17,2026-12-16,Delivered,-1.0,Early,90

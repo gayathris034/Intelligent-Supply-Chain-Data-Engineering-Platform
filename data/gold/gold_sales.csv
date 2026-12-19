@@ -1,0 +1,13 @@
+order_id,customer_id,product_id,product_name,category,order_date,sales_month,quantity,order_unit_price,sales_amount,order_status
+ORD001,CUST001,PRD001,Laptop,Electronics,2026-12-01,2026-12,2,55000,110000,Delivered
+ORD002,CUST002,PRD002,Wireless Mouse,Accessories,2026-12-02,2026-12,5,750,3750,Delivered
+ORD003,CUST003,PRD004,Monitor,Electronics,2026-12-03,2026-12,1,15000,15000,Shipped
+ORD004,CUST004,PRD005,Office Chair,Furniture,2026-12-04,2026-12,3,6500,19500,Processing
+ORD005,CUST005,PRD007,Headphones,Electronics,2026-12-05,2026-12,4,2500,10000,Delivered
+ORD006,CUST001,PRD003,Keyboard,Accessories,2026-12-06,2026-12,2,1200,2400,Shipped
+ORD007,CUST006,PRD009,Printer,Electronics,2026-12-07,2026-12,1,18000,18000,Processing
+ORD008,CUST007,PRD008,USB Cable,Accessories,2026-12-08,2026-12,10,250,2500,Delivered
+ORD009,CUST008,PRD010,Webcam,Electronics,2026-12-09,2026-12,2,3200,6400,Cancelled
+ORD010,CUST009,PRD006,Desk,Furniture,2026-12-10,2026-12,2,8500,17000,Processing
+ORD011,CUST002,PRD007,Headphones,Electronics,2026-12-11,2026-12,3,2500,7500,Shipped
+ORD012,CUST010,PRD002,Wireless Mouse,Accessories,2026-12-12,2026-12,8,750,6000,Delivered

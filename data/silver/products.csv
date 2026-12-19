@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price,supplier_id
+PRD001,Laptop,Electronics,55000,SUP001
+PRD002,Wireless Mouse,Accessories,750,SUP002
+PRD003,Keyboard,Accessories,1200,SUP003
+PRD004,Monitor,Electronics,15000,SUP001
+PRD005,Office Chair,Furniture,6500,SUP004
+PRD006,Desk,Furniture,8500,SUP005
+PRD007,Headphones,Electronics,2500,SUP006
+PRD008,USB Cable,Accessories,250,SUP002
+PRD009,Printer,Electronics,18000,SUP007
+PRD010,Webcam,Electronics,3200,SUP008
